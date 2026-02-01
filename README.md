@@ -29,3 +29,4 @@ Our Service does not address anyone under the age of 13. We do not knowingly col
 We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
 ## 5. Contact Us
 If you have any questions about this Privacy Policy, please contact us.
+omar.ben.haid@gmail.com
